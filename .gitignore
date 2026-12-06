@@ -1,0 +1,23 @@
+# Secrets - never commit these
+.env
+*.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated data (rebuilt from the CSV files every run)
+data/recruitment.db
+data/llm_schema.txt
+data/metadata.json
+data/uploads/
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Streamlit secrets (real keys live here)
+.streamlit/secrets.toml

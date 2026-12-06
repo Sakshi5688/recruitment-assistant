@@ -1,0 +1,74 @@
+{
+  "database": "C:\\Users\\woods\\Documents\\Sakshi Chavan\\recruitment multi-agent\\data\\recruitment.db",
+  "tables": [
+    {
+      "table_name": "sample_candidates",
+      "row_count": 8,
+      "columns": [
+        {
+          "name": "candidate_name",
+          "type": "TEXT",
+          "primary_key": false,
+          "nullable": true
+        },
+        {
+          "name": "email",
+          "type": "TEXT",
+          "primary_key": false,
+          "nullable": true
+        },
+        {
+          "name": "skills",
+          "type": "TEXT",
+          "primary_key": false,
+          "nullable": true
+        },
+        {
+          "name": "experience_years",
+          "type": "INTEGER",
+          "primary_key": false,
+          "nullable": true
+        },
+        {
+          "name": "education",
+          "type": "TEXT",
+          "primary_key": false,
+          "nullable": true
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "table_name": "sample_jobs",
+      "row_count": 4,
+      "columns": [
+        {
+          "name": "job_title",
+          "type": "TEXT",
+          "primary_key": false,
+          "nullable": true
+        },
+        {
+          "name": "required_skills",
+          "type": "TEXT",
+          "primary_key": false,
+          "nullable": true
+        },
+        {
+          "name": "minimum_experience",
+          "type": "INTEGER",
+          "primary_key": false,
+          "nullable": true
+        },
+        {
+          "name": "job_description",
+          "type": "TEXT",
+          "primary_key": false,
+          "nullable": true
+        }
+      ],
+      "relationships": []
+    }
+  ],
+  "views": []
+}

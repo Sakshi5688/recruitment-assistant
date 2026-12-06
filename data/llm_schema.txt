@@ -1,0 +1,12 @@
+Table: sample_candidates (8 rows)
+  - candidate_name: TEXT
+  - email: TEXT
+  - skills: TEXT
+  - experience_years: INTEGER
+  - education: TEXT
+
+Table: sample_jobs (4 rows)
+  - job_title: TEXT
+  - required_skills: TEXT
+  - minimum_experience: INTEGER
+  - job_description: TEXT

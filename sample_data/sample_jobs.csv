@@ -1,0 +1,5 @@
+job_title,required_skills,minimum_experience,job_description
+Python Developer,"Python, FastAPI, SQL",2,Build and maintain Python APIs.
+Data Analyst,"SQL, Pandas, Power BI",2,Analyze data and prepare reports.
+Machine Learning Engineer,"Python, Machine Learning, TensorFlow",3,Develop and evaluate machine learning models.
+Backend Developer,"Java, REST API, Docker",3,Develop backend services and APIs.

@@ -1,0 +1,9 @@
+candidate_name,email,skills,experience_years,education
+Aarav Sharma,aarav@example.com,"Python, SQL, FastAPI, Git",4,B.Tech
+Diya Patel,diya@example.com,"Python, Pandas, Machine Learning, SQL",3,M.Sc Computer Science
+Kabir Desai,kabir@example.com,"Java, Spring Boot, SQL, Docker",5,B.E.
+Meera Joshi,meera@example.com,"Python, Django, REST API, Docker",2,MCA
+Rohan Nair,rohan@example.com,"Excel, SQL, Power BI, Python",2,B.Com
+Sara Khan,sara@example.com,"Python, Machine Learning, TensorFlow, Pandas",6,M.Tech
+Ishaan Rao,ishaan@example.com,"Java, Git, REST API, AWS",3,B.Tech
+Priya Mehta,priya@example.com,"SQL, Power BI, Pandas, Excel",4,B.Sc Statistics

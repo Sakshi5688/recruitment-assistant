@@ -1,0 +1,18 @@
+# Both themes are defined, so the app menu (top right, three dots -> Settings)
+# offers Light, Dark, or "Use system setting".
+
+[theme.light]
+primaryColor = "#2D5BFF"
+backgroundColor = "#F4F6FB"
+secondaryBackgroundColor = "#E7ECF8"
+textColor = "#0F1B33"
+font = "sans serif"
+baseRadius = "large"
+
+[theme.dark]
+primaryColor = "#7B9BFF"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#152038"
+textColor = "#E8EEFB"
+font = "sans serif"
+baseRadius = "large"
